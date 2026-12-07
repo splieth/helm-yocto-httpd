@@ -4,6 +4,6 @@ go 1.13
 
 require (
 	github.com/gruntwork-io/terratest v0.21.0
-	github.com/stretchr/testify v1.4.0
+	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.0.0-20181110191121-a33c8200050f
 )
